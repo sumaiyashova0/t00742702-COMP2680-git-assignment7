@@ -1,0 +1,2 @@
+Hobbies: Coding, music, web design
+Skills: HTML, CSS, JavaScript
